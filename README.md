@@ -59,6 +59,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [LlamaIndex Pipelines](https://github.com/run-llama/llama_index) – End-to-end pipelines for chunking, retrieval, reranking, and evaluation.
 - [Deepset Cloud](https://www.deepset.ai/cloud) – Fully managed RAG pipelines built on Haystack.
 - [FastRAG](https://github.com/bojone/fastrank) – Minimal, efficient RAG pipeline with reranking.
+- [YPipe](https://ypipe.com/) – Self-hosted KnowledgePipe Context and MCP platform for multi-tenant RAG, knowledge graphs, and deterministic PII/secret redaction.
 
 ## Evaluation & Benchmarking
 
